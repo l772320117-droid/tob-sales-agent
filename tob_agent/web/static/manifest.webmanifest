@@ -1,0 +1,17 @@
+{
+  "name": "ToB 销售 Agent",
+  "short_name": "销售Agent",
+  "description": "ToB 半导体电容全流程销售 Agent 工作台",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/static/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

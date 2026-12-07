@@ -1,0 +1,21 @@
+{
+  "id": "lead",
+  "handler": "lead",
+  "order": 1,
+  "display_name": "线索挖掘",
+  "icon": "🔎",
+  "cmd": "线索",
+  "aliases": ["线索挖掘", "lead"],
+  "short": "根据目标行业画像筛选和评分潜在客户",
+  "goal": "圈定高价值目标行业，对候选公司打分分级，一键导入 A/B 级线索",
+  "needs_customer": false,
+  "primary": "candidates",
+  "triggers": ["线索", "找客户", "潜在客户", "名单", "ICP", "目标客户"],
+  "inputs": [
+    {"name": "industries", "label": "目标行业", "type": "multiselect", "options_key": "industries"},
+    {"name": "focus", "label": "主推产品/关注点", "type": "text", "placeholder": "例如：车规 MLCC / 高压薄膜", "default": "车规 MLCC"},
+    {"name": "region", "label": "目标区域", "type": "text", "placeholder": "例如：华南 / 长三角"},
+    {"name": "candidates", "label": "候选公司列表（每行一家：公司名 行业/备注）", "type": "textarea",
+     "placeholder": "比亚迪半导体 汽车 车规 量产\n某某电源科技 光伏逆变器 扩产"}
+  ]
+}

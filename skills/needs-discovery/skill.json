@@ -1,0 +1,20 @@
+{
+  "id": "discovery",
+  "handler": "discovery",
+  "order": 4,
+  "display_name": "需求挖掘",
+  "icon": "💡",
+  "cmd": "需求",
+  "aliases": ["需求挖掘", "discovery"],
+  "short": "基于已有画像或聊天记录提炼需求并生成 SPIN 提问清单",
+  "goal": "挖清现状、痛点、影响与核心诉求，补全关键画像字段",
+  "needs_customer": true,
+  "primary": "chat",
+  "triggers": ["需求", "聊天记录", "SPIN", "痛点", "挖需求"],
+  "inputs": [
+    {"name": "chat", "label": "近期聊天记录（选填，填写后自动做对话分析）", "type": "textarea",
+     "placeholder": "可直接粘贴微信/飞书聊天记录；留空则基于客户已有画像生成 SPIN 提问"},
+    {"name": "me", "label": "我的名字", "type": "text", "default": "我"},
+    {"name": "channel", "label": "渠道", "type": "select", "options": ["微信", "飞书", "线下"], "default": "微信"}
+  ]
+}

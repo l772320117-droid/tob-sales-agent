@@ -1,0 +1,19 @@
+{
+  "id": "research",
+  "handler": "research",
+  "order": 2,
+  "display_name": "客户调研",
+  "icon": "🧭",
+  "cmd": "调研",
+  "aliases": ["客户调研", "research"],
+  "short": "从公开资料提炼客户背景、痛点、决策链与切入产品",
+  "goal": "把官网/新闻/招聘信息转化为结构化调研卡片并自动更新客户画像",
+  "needs_customer": true,
+  "primary": "material",
+  "triggers": ["调研", "官网", "公司简介", "背景", "新闻", "招聘", "了解这家"],
+  "inputs": [
+    {"name": "company", "label": "目标公司名称", "type": "text", "placeholder": "例如：深圳某某汽车电子有限公司"},
+    {"name": "material", "label": "公开资料（官网简介 / 新闻 / 招聘信息粘贴）", "type": "textarea",
+     "placeholder": "粘贴公司简介、产品线、新项目新闻、招聘岗位要求或聊天背景……"}
+  ]
+}

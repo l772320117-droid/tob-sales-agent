@@ -1,0 +1,26 @@
+# 本地数据、导出与运行缓存
+data/
+exports/
+*.db
+*.db-journal
+*.db-wal
+.env
+.env.*
+
+# 打包构建产物与本机启动器配置
+build/
+dist/
+*.spec
+*.exe
+assets/python_home.txt
+
+# Python 与编辑器缓存
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+

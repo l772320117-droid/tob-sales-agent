@@ -1,0 +1,18 @@
+{
+  "id": "objection",
+  "handler": "objection",
+  "order": 6,
+  "display_name": "异议处理",
+  "icon": "🛡️",
+  "cmd": "异议",
+  "aliases": ["异议处理", "objection"],
+  "short": "识别客户真实顾虑，给出四步拆解与直接可用的回应话术",
+  "goal": "先共情探询再给价值回应，不卑不亢化解价格/竞品/交期等阻力",
+  "needs_customer": true,
+  "primary": "objection",
+  "triggers": ["太贵", "贵了", "贵太多", "很贵", "偏贵", "价格高", "便宜点", "降价", "考虑一下", "再说", "不需要", "已有供应商", "不想换", "没预算", "做不了主", "交期太长", "国产不行"],
+  "inputs": [
+    {"name": "objection", "label": "客户异议原话", "type": "textarea",
+     "placeholder": "例如：你们价格比村田贵太多了 / 我们现在用老供应商不想换"}
+  ]
+}

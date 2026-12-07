@@ -1,0 +1,4 @@
+# 可选依赖：核心功能只需要 Python 3.9+ 标准库
+openpyxl      # 上传 Excel (.xlsx) 知识库
+pypdf         # 上传 PDF 知识库
+python-docx   # 上传 Word (.docx) 知识库

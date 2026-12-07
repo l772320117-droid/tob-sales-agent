@@ -1,0 +1,19 @@
+{
+  "id": "closing",
+  "handler": "closing",
+  "order": 7,
+  "display_name": "成交维护",
+  "icon": "🤝",
+  "cmd": "维护",
+  "aliases": ["成交", "成交维护", "closing"],
+  "short": "生成按日期倒排的交付维护计划、待兑现承诺与转介绍话术",
+  "goal": "兑现安全感与价值，保障首单交付，持续挖掘增购与转介绍",
+  "needs_customer": true,
+  "primary": "note",
+  "triggers": ["成交", "签合同", "下单了", "签了", "交付", "维护", "回款", "转介绍", "首单"],
+  "inputs": [
+    {"name": "phase", "label": "当前阶段", "type": "select", "options_key": "closing_phases"},
+    {"name": "date", "label": "基准日期", "type": "date"},
+    {"name": "note", "label": "补充备注（选填）", "type": "textarea", "placeholder": "例如：首单 20k 车规 MLCC，客户要求随货附 PPAP"}
+  ]
+}

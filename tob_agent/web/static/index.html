@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#2563eb">
+  <title>ToB 销售 Agent · Agent Manager</title>
+  <link rel="icon" type="image/svg+xml" href="/static/icon.svg">
+  <link rel="manifest" href="/static/manifest.webmanifest">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="ag-shell" id="ag-shell">
+    <div class="ag-sidebar-backdrop hidden" id="ag-sidebar-backdrop"></div>
+    <!-- 左栏：Agent Manager 客户会话列表 + 底部工具坞 -->
+    <aside class="ag-sidebar" id="ag-sidebar">
+      <div class="ag-brand">
+        <div class="ag-brand-row">
+          <div class="ag-logo">⚡</div>
+          <div class="ag-brand-text">
+            <div class="ag-brand-title">ToB 销售 Agent</div>
+            <div class="ag-brand-sub">Agent Manager · 半导体电容</div>
+          </div>
+        </div>
+        <button class="btn btn-primary ag-new-btn" id="ag-new-thread-btn" title="新建客户会话">＋ 新建客户会话</button>
+        <div class="ag-new-box hidden" id="ag-new-thread-box">
+          <input type="text" id="ag-new-thread-input" placeholder="输入客户称呼，如 张工 / 某车企…" autocomplete="off">
+          <div class="row" style="gap:6px;margin-top:6px;justify-content:flex-end">
+            <button class="btn btn-sm" id="ag-new-cancel">取消</button>
+            <button class="btn btn-sm btn-primary" id="ag-new-confirm">创建并进入</button>
+          </div>
+        </div>
+        <div class="ag-search-wrap">
+          <input type="text" id="ag-thread-search" placeholder="🔍 搜索客户、阶段或环节…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="ag-filter-bar" id="ag-filter-bar">
+        <button class="ag-filter-pill active" data-filter="all">全部</button>
+        <button class="ag-filter-pill" data-filter="跟进中">跟进中</button>
+        <button class="ag-filter-pill" data-filter="赢单">赢单</button>
+        <button class="ag-filter-pill" data-filter="丢单">丢单</button>
+      </div>
+
+      <div class="ag-threads" id="ag-threads">
+        <!-- 由 core.mjs 动态渲染：公共线索池 + 各客户会话线程 -->
+      </div>
+
+      <nav class="ag-dock" id="nav">
+        <div class="ag-dock-label">工作区与工具</div>
+        <a href="#/pipeline?tab=customers" data-dock="customers"><span>👥</span><span>客户总览</span></a>
+        <a href="#/pipeline?tab=tickets" data-dock="tickets"><span>🎫</span><span>部门工单</span><span class="ag-dock-badge hidden" id="ag-ticket-badge">0</span></a>
+        <a href="#/pipeline?tab=habits" data-dock="habits"><span>📈</span><span>习惯与蒸馏</span></a>
+        <a href="#/hud" data-route="hud" data-dock="hud"><span>👓</span><span>智能眼镜</span></a>
+        <a href="#/settings" data-route="settings" data-dock="settings"><span>⚙</span><span>设置</span></a>
+      </nav>
+    </aside>
+
+    <!-- 中栏 + 右侧可开合产物面板 -->
+    <div class="ag-main">
+      <header class="ag-topbar">
+        <div class="ag-topbar-left">
+          <button class="ag-icon-btn" id="ag-sidebar-toggle" title="展开/收起左侧会话栏">☰</button>
+          <div id="ag-topbar-context" class="ag-topbar-context">
+            <span class="page-title" id="page-title">销售工作台</span>
+          </div>
+        </div>
+        <div class="ag-topbar-center" id="ag-topbar-modes"></div>
+        <div class="ag-topbar-right">
+          <a href="#/settings?tab=llm" class="engine-badge" id="engine-badge" title="点击配置大模型">加载中…</a>
+          <button class="btn btn-sm ag-pane-toggle" id="ag-pane-toggle" title="打开/收起右侧产物面板">
+            <span>◫ 产物面板</span>
+            <span class="ag-pane-cnt hidden" id="ag-pane-cnt">0</span>
+          </button>
+          <button class="btn btn-sm hidden" id="ag-logout-btn" title="退出登录">🔒 退出</button>
+        </div>
+      </header>
+
+      <div class="ag-workspace">
+        <main id="view" class="ag-center"></main>
+
+        <!-- 右栏：Antigravity 可开合产物面板（Artifact & Context Side Pane） -->
+        <aside id="artifact-pane" class="ag-artifact-pane hidden">
+          <div class="ag-ap-header">
+            <div class="ag-ap-tabs" id="ag-ap-tabs">
+              <button class="ag-ap-tab active" data-aptab="doc">📄 产物</button>
+              <button class="ag-ap-tab" data-aptab="profile">👤 客户画像</button>
+              <button class="ag-ap-tab" data-aptab="journey">🛤 成交旅程</button>
+            </div>
+            <button class="ag-icon-btn" id="ag-ap-close" title="收起面板">✕</button>
+          </div>
+          <div id="ag-ap-selector" class="ag-ap-selector hidden"></div>
+          <div id="ag-ap-body" class="ag-ap-body"></div>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <!-- AR 智能眼镜镜片模拟弹窗 -->
+  <div id="hud-modal" class="modal hidden">
+    <div class="modal-backdrop" id="hud-modal-close"></div>
+    <div class="modal-box">
+      <div class="modal-head">
+        <span id="hud-modal-title">👓 智能眼镜预览</span>
+        <button class="btn btn-sm" id="hud-modal-x">关闭</button>
+      </div>
+      <div id="hud-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- 公网访问登录门禁（本机免密模式下保持隐藏） -->
+  <div id="auth-gate" class="auth-gate hidden">
+    <div class="auth-card">
+      <div class="ag-brand-row" style="justify-content:center;margin-bottom:14px">
+        <div class="ag-logo" style="width:36px;height:36px;font-size:18px">⚡</div>
+        <div class="ag-brand-text">
+          <div class="ag-brand-title" style="font-size:16px">ToB 销售 Agent</div>
+          <div class="ag-brand-sub">云端安全工作台 · 请输入访问密码</div>
+        </div>
+      </div>
+      <div class="field">
+        <label>访问密码</label>
+        <input type="password" id="auth-pw" placeholder="输入访问密码，按 Enter 登录" autocomplete="current-password">
+      </div>
+      <div id="auth-err" class="tag tag-red mt-8 hidden" style="display:block;text-align:center"></div>
+      <button class="btn btn-primary mt-12" id="auth-submit" style="width:100%;justify-content:center;padding:9px">登录进入</button>
+    </div>
+  </div>
+
+  <div id="toast-wrap" class="toast-wrap"></div>
+  <script type="module" src="/static/app.mjs"></script>
+</body>
+</html>

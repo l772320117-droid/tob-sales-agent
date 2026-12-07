@@ -1,0 +1,20 @@
+{
+  "id": "outreach",
+  "handler": "outreach",
+  "order": 3,
+  "display_name": "首次触达",
+  "icon": "✉️",
+  "cmd": "触达",
+  "aliases": ["首次触达", "outreach"],
+  "short": "生成低压力、价值导向的开场话术与 20 天跟进节奏",
+  "goal": "建立安全感与专业背书，避免一上来硬推销，拿到对方回应",
+  "needs_customer": true,
+  "primary": "extra",
+  "triggers": ["开场", "触达", "第一次联系", "破冰", "打招呼", "加了微信", "怎么开口"],
+  "inputs": [
+    {"name": "channel", "label": "触达渠道", "type": "select", "options": ["微信", "飞书", "邮件", "电话"], "default": "微信"},
+    {"name": "angle", "label": "切入角度", "type": "select", "options_key": "angles"},
+    {"name": "product", "label": "切入产品", "type": "text", "default": "MLCC", "placeholder": "例如：车规 MLCC"},
+    {"name": "extra", "label": "补充背景（选填）", "type": "textarea", "placeholder": "例如：上周深圳电子展加的微信，对方关注 OBC 项目"}
+  ]
+}

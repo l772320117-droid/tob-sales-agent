@@ -1,0 +1,20 @@
+{
+  "id": "proposal",
+  "handler": "proposal",
+  "order": 5,
+  "display_name": "方案报价",
+  "icon": "📋",
+  "cmd": "报价",
+  "aliases": ["方案报价", "proposal"],
+  "short": "匹配产品库自动核算阶梯价、交期与库存，缺料自动开工单",
+  "goal": "输出专业清晰的阶梯报价表与发送话术，控制折扣权限",
+  "needs_customer": true,
+  "primary": "needs",
+  "triggers": ["报价", "报个价", "价格单", "报价单", "方案", "多少钱"],
+  "inputs": [
+    {"name": "needs", "label": "产品需求规格（留空则自动读取客户画像中的需求）", "type": "textarea",
+     "placeholder": "例如：0805 4.7uF 50V X7R 车规 10k；1210 22uF 100V"},
+    {"name": "discount", "label": "额外折扣（%）", "type": "number", "default": 0},
+    {"name": "validity", "label": "报价有效期（天）", "type": "number", "default_key": "validity_days"}
+  ]
+}

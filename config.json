@@ -1,0 +1,49 @@
+{
+  "llm": {
+    "provider": "none",
+    "model": "",
+    "base_url": "",
+    "api_key_env": "TOB_LLM_API_KEY",
+    "temperature": 0.3,
+    "timeout": 90,
+    "_help": "provider 可选: none(纯规则离线) | openai_compatible(OpenAI/DeepSeek/通义千问等) | gemini | claude。API Key 放在环境变量 TOB_LLM_API_KEY 中。DeepSeek 示例: base_url=https://api.deepseek.com/v1, model=deepseek-chat；通义: base_url=https://dashscope.aliyuncs.com/compatible-mode/v1, model=qwen-plus"
+  },
+  "me_names": ["我"],
+  "db_path": "data/tob.db",
+  "skills_dir": "skills",
+  "auth": {
+    "password": "",
+    "_help": "公网 VPS 部署时填写访问密码，或设置环境变量 TOB_ACCESS_PASSWORD；本机桌面使用留空即可免登录"
+  },
+  "cloud_url": "",
+  "rules": {
+    "sales_stages": "rules/sales_stages.json",
+    "friend_stages": "rules/friend_stages.json",
+    "windows": "rules/windows.json",
+    "pipeline": "rules/pipeline.json"
+  },
+  "hud": {
+    "device": "terminal",
+    "mode": "fixed",
+    "fixed_cps": 6,
+    "follow_cps_default": 5,
+    "width": 32,
+    "socket_host": "127.0.0.1",
+    "socket_port": 8765,
+    "_help": "device: terminal(终端模拟眼镜) | socket(推送到外部眼镜端，眼镜只做显示器)。mode: fixed(固定速度) | follow(跟随用户读速)。cps=每秒字数，width=眼镜一行显示宽度(半角字符数，1个汉字=2)"
+  },
+  "tickets": {
+    "webhook_url": "",
+    "webhook_type": "feishu",
+    "routes": {
+      "MLCC": "MLCC 产品线",
+      "钽电容": "钽电容产品线",
+      "铝电解": "铝电解产品线",
+      "薄膜": "薄膜电容产品线",
+      "库存": "供应链/库存组",
+      "替代": "FAE 技术支持组",
+      "default": "销售支持小组"
+    },
+    "reply_promise_hours": 2
+  }
+}

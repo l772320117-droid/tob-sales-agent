@@ -1,0 +1,54 @@
+ToB Sales Agent 非商业个人使用许可协议
+ToB Sales Agent Non-Commercial Personal Use License
+
+Copyright (c) 2026 l772320117-droid (https://github.com/l772320117-droid). All rights reserved.
+
+================================================================================
+中文条款（与英文条款具有同等效力）
+================================================================================
+
+本软件及其源代码、规则库、提示词模板、界面资源与相关文档（统称“本软件”）采用【非商业个人使用许可协议】公开源代码。下载、安装、运行、复制、修改或分发本软件，即表示您同意受以下全部条款约束：
+
+一、允许的使用范围（个人非商业用途）
+在完全遵守本协议第二条与第三条的前提下，版权持有人免费授予【自然人个人】一项非排他、不可转让、全球范围内的许可，仅限于以下非商业目的：
+1. 个人学习、学术研究、技术交流与个人能力提升；
+2. 非营利性质的个人测试、评估、修改源代码及在个人设备上自用；
+3. 向其他个人非商业用户免费分享本软件副本或修改版本（不得收取任何费用或附加商业条件）。
+
+二、保留署名与版权声明要求（必须保留署名）
+1. 您在复制、分发、公开展示本软件或基于本软件创作的任何修改版、衍生作品时，必须在所有副本及显著位置完整保留原作者的版权声明、项目来源链接及本许可协议（LICENSE）全文；
+2. 若您对本软件进行了修改，必须在修改后的文件或说明文档中明确标注您所做的修改，且不得暗示原作者为您或您的修改版本背书；
+3. 不得移除、遮挡或篡改软件界面、文档或源代码中包含的版权标识与作者署名。
+
+三、严禁公司与商业用途（禁止商用）
+未经版权持有人事先书面商业授权，严禁任何公司、企业、法人机构、商业团队、个体工商户或以营利/商业经营为目的的个人将本软件（包括源代码、编译后的可执行程序及任何衍生/修改版本）用于任何商业或企业用途，禁止行为包括但不限于：
+1. 企业内部使用：任何公司、企业或商业团队在日常销售业务、客户跟进、员工培训、内部管理或生产运营中部署或使用本软件；
+2. 商业分发与售卖：将本软件直接出售，或打包、嵌入、集成至任何商业软件、智能硬件（如智能眼镜等）或解决方案中进行销售或交付；
+3. 商业服务与托管：基于本软件对外提供付费 SaaS 服务、云端托管服务、代部署服务、技术支持或商业咨询服务。
+
+如需在公司/企业内部使用或获取商业授权，请通过 GitHub 仓库主页联系原作者取得书面授权。
+
+四、免责声明
+本软件按“原样”（AS IS）提供，不附带任何明示或暗示的担保，包括但不限于适销性、特定用途适用性及不侵权的担保。在任何情况下，作者或版权持有人均不对因使用或无法使用本软件而产生的任何直接、间接、附带或衍生损害及数据丢失承担责任。
+
+================================================================================
+English Version
+================================================================================
+
+Permission is hereby granted, free of charge, to any natural person obtaining a copy of this software and associated source code, rules, templates, and documentation files (collectively, the "Software"), to use, copy, modify, and share the Software SOLELY FOR PERSONAL, NON-COMMERCIAL PURPOSES, subject to the following conditions:
+
+1. Permitted Personal Use
+   Individuals may download, run, study, and modify the Software for personal learning, academic research, and non-commercial personal evaluation, and may redistribute unmodified or modified copies free of charge to other individuals for non-commercial personal use only.
+
+2. Attribution Requirement
+   The above copyright notice, original author attribution, link to the original repository, and this permission notice (LICENSE) shall be retained intact in all copies, modified versions, or substantial portions of the Software. Modified versions must clearly state that changes were made to the original Software.
+
+3. Strict Prohibition of Corporate and Commercial Use
+   Without prior written commercial authorization from the copyright holder, NO corporation, company, business entity, commercial team, or individual acting for commercial gain may use, deploy, host, or distribute the Software (or any derivative work thereof) for any business or commercial purpose. Prohibited uses explicitly include, without limitation:
+   (a) Internal corporate or business use (e.g., use by a company's sales team, customer management, employee training, or internal operations);
+   (b) Selling, licensing, bundling, or embedding the Software into any commercial software, hardware device, or commercial solution;
+   (c) Offering paid SaaS, cloud hosting, deployment, consulting, or support services based on the Software.
+   For corporate deployment or commercial licensing inquiries, please contact the copyright holder via the GitHub repository.
+
+4. Disclaimer of Warranty & Limitation of Liability
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
